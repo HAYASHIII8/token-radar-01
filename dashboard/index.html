@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">DefiLlama snapshot &middot; <span id="asof"></span> &middot; model radar-2</p>
+    <h1>Token Radar</h1>
+    <p class="lede">Every protocol in the snapshot that <strong>records no token</strong>, ranked by what its
+      launch would be worth if its record stayed as it is. Not a prediction of whether or when a token
+      is issued — a ranking of the value already on the table.</p>
+    <dl class="stats" id="stats"></dl>
+  </div>
+</header>
+<nav class="controls wrap" aria-label="Board controls">
+  <label>Search <input id="q" type="search" placeholder="name or slug" autocomplete="off"></label>
+  <label>Category <select id="cat"></select></label>
+  <label>Chain <select id="chain"></select></label>
+  <label>List <select id="list">
+    <option value="">All 198 rows</option>
+    <option value="watchlist">Watchlist only</option>
+    <option value="early">Early (below the floor)</option>
+    <option value="above-floor">Above the floor, off the watchlist</option>
+  </select></label>
+  <label>Sort <select id="sort">
+    <option value="rank">Implied value</option>
+    <option value="tvl">TVL</option>
+    <option value="growth">7-day growth</option>
+    <option value="age">Age, oldest first</option>
+  </select></label>
+  <p class="count" id="count" aria-live="polite"></p>
+</nav>
+<main class="wrap" id="view" aria-live="polite"></main>
+<section class="wrap live" id="live"></section>
+<footer class="wrap method" id="method"></footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
